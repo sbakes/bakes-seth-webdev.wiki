@@ -20,21 +20,21 @@ DB
 ---
 To support the database we will have a number of different tables, including: 
 -user-profiles
-    - PK:email
-    - FK:Favorite Articles
-    - FK:Favorite Authors
-    - FK:Favorite Category
+*     - PK:email
+*     - FK:Favorite Articles
+*     - FK:Favorite Authors
+*     - FK:Favorite Category
 -categories
-    - Name
-    - PK:category-id
+*     - Name
+*     - PK:category-id
 -authors
-    - Name
-    - PK:Author-id
-    - Host News Source
+*     - Name
+*     - PK:Author-id
+*     - Host News Source
 -news-sources:
-    - Name
-    - PK:Source-id
-    - Host Country
+*     - Name
+*     - PK:Source-id
+*     - Host Country
 
 
 
