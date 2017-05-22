@@ -12,6 +12,13 @@ Every user will have a profile, including favorite categories and any bookmarked
 
 Other user functionalities include favorite (bookmarking) articles for easy reference and setting favorite categories or authors. These will have a special color when shown on the list (may make this an option rather than a strict requirement).  It will also default the user to their favorite categories.
 
+The User will be able too:
+  Search for news articles
+  Manage their profile
+  View their bookmarked articles
+  Sort / query for certain articles
+  Submit News Articles
+
 Back End
 ---------
 News Articles will be collected from a number of different news sources using the newspaper api (although I may change this if I find a better one). The articles will be collected with the relevant data and then parsed into a format appropriate for our database. 
@@ -24,17 +31,20 @@ To support the database we will have a number of different tables, including:
 2. - FK:Favorite Articles
 3. - FK:Favorite Authors
 4. - FK:Favorite Category
+5. - Name
 * -categories
 1. - Name
 2. - PK:category-id
 * -authors
 1. - Name
 2. - PK:Author-id
-3. - Host News Source
+3. - FK:Host News Source
 * -news-sources:
 1. - Name
 2. - PK:Source-id
 3. - Host Country
+* -country:
+1. - PK:Name
 
 
 
