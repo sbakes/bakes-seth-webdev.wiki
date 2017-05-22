@@ -18,23 +18,23 @@ News Articles will be collected from a number of different news sources using th
 
 DB
 ---
-To support the database we will have a number of different tables, including: /n
--user-profiles
-*     - PK:email
-*     - FK:Favorite Articles
-*     - FK:Favorite Authors
-*     - FK:Favorite Category
--categories
-*     - Name
-*     - PK:category-id
--authors
-*     - Name
-*     - PK:Author-id
-*     - Host News Source
--news-sources:
-*     - Name
-*     - PK:Source-id
-*     - Host Country
+To support the database we will have a number of different tables, including:
+* -user-profiles
+1. - PK:email
+2. - FK:Favorite Articles
+3. - FK:Favorite Authors
+4. - FK:Favorite Category
+* -categories
+1. - Name
+2. - PK:category-id
+* -authors
+1. - Name
+2. - PK:Author-id
+3. - Host News Source
+* -news-sources:
+1. - Name
+2. - PK:Source-id
+3. - Host Country
 
 
 
