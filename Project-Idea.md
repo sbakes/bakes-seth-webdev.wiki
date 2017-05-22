@@ -4,7 +4,7 @@ Solution:
 
 All Inclusive News Aggregator
 ----------------------
-user
+User
 ----
 Users: Admin, User
 
