@@ -21,7 +21,7 @@ The User will be able too:
 
 Back End
 ---------
-News Articles will be collected from a number of different news sources using the newspaper api (although I may change this if I find a better one). The articles will be collected with the relevant data and then parsed into a format appropriate for our database. 
+News Articles will be collected from a number of different news sources using the newspaper api, https://newsapi.org/, (although I may change this if I find a better one). The articles will be collected with the relevant data and then parsed into a format appropriate for our database. 
 
 DB
 ---
