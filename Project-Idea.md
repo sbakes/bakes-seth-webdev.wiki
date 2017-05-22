@@ -18,7 +18,7 @@ News Articles will be collected from a number of different news sources using th
 
 DB
 ---
-To support the database we will have a number of different tables, including: 
+To support the database we will have a number of different tables, including: /n
 -user-profiles
 *     - PK:email
 *     - FK:Favorite Articles
